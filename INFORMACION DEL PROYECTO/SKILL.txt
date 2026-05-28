@@ -1,0 +1,1124 @@
+SKILL / CONTEXTO ACTUALIZADO DEL PROYECTO — BLUE STORE GAMING
+
+INFORMACIÓN GENERAL
+
+Estoy desarrollando una aplicación web tipo e-commerce llamada:
+
+BLUE STORE GAMING
+
+El proyecto está enfocado en recargas digitales de videojuegos como:
+
+- Free Fire
+- PUBG Mobile
+- Call of Duty Mobile
+- Mobile Legends
+- Valorant
+- Roblox
+
+La app tendrá estética:
+
+- Gaming moderna
+- Minimalista
+- Oscura
+- Mobile-first
+- Responsive
+- Fondo negro azulado
+- Acentos azules
+- Texto blanco
+- Bordes redondeados
+- Sombras suaves
+- Glow azul sutil
+
+MODELO DE NEGOCIO
+
+El sistema será semiautomático:
+
+1. El cliente selecciona un videojuego.
+2. El cliente elige un paquete.
+3. El cliente realiza el pago.
+4. El cliente sube el comprobante.
+5. El sistema registra la orden.
+6. El sistema envía la información a Telegram.
+7. El administrador realiza manualmente la recarga.
+8. El administrador cambia el estado del pedido.
+9. El cliente consulta el estado en “Mis órdenes”.
+
+STACK TECNOLÓGICO
+
+Frontend:
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- shadcn/ui
+- Lucide React
+
+Backend futuro:
+
+- Next.js API Routes
+- Server Actions
+
+Base de datos futura:
+
+- Supabase PostgreSQL
+
+Autenticación futura:
+
+- Supabase Auth
+
+Storage futuro:
+
+- Supabase Storage
+
+Validaciones futuras:
+
+- React Hook Form
+- Zod
+
+Integraciones futuras:
+
+- Telegram Bot API
+
+Control de versiones:
+
+- Git
+- GitHub
+
+Hosting futuro:
+
+- Vercel
+
+ENTORNO
+
+Ya está instalado:
+
+- Visual Studio Code
+- Node.js
+- npm
+- Git
+
+El proyecto fue creado dentro de:
+
+blue-store-gaming
+
+Corre correctamente en local:
+
+http://localhost:3000
+
+Como PowerShell bloqueaba npm por política de ejecución, se usa:
+
+npm.cmd
+
+Ejemplos:
+
+npm.cmd run dev
+npm.cmd install paquete
+
+También existe una tarea de VS Code para levantar el servidor:
+
+PAGINA_WEB_BLUESTORE/.vscode/tasks.json
+
+Tarea:
+
+Iniciar Blue Store Gaming
+
+Ejecuta:
+
+npm.cmd run dev
+
+dentro de:
+
+blue-store-gaming
+
+Se puede iniciar con:
+
+Ctrl + Shift + B
+
+COMANDO USADO PARA CREAR EL PROYECTO
+
+npx.cmd create-next-app@latest blue-store-gaming
+
+Configuración usada:
+
+- TypeScript: Yes
+- ESLint: Yes
+- Tailwind CSS: Yes
+- src directory: Yes
+- App Router: Yes
+- Turbopack: Yes
+- Customize import alias: No
+- React Compiler: Yes
+- AGENTS.md: Yes
+
+LIBRERÍAS INSTALADAS
+
+Ya están instaladas:
+
+- lucide-react
+- clsx
+- tailwind-merge
+- shadcn/ui
+
+Comando usado para librerías base:
+
+npm.cmd install lucide-react clsx tailwind-merge
+
+shadcn/ui fue inicializado con:
+
+npx.cmd shadcn@latest init
+
+Configuración usada:
+
+- Component library: Radix
+- Preset: Nova
+
+Luego se agregaron componentes iniciales:
+
+npx.cmd shadcn@latest add card input label sheet badge separator
+
+COMPONENTES UI DISPONIBLES
+
+Actualmente se usan:
+
+- Button
+- Card
+- CardContent
+- Badge
+
+Iconos de lucide-react usados:
+
+- Menu
+- Search
+- ShoppingCart
+- CircleUserRound
+- Gamepad2
+- Gem
+- ShieldCheck
+- Zap
+- Headphones
+- Home
+- ClipboardList
+- UserRound
+
+ESTRUCTURA ACTUAL DEL PROYECTO
+
+Estructura general actual:
+
+blue-store-gaming
+├── public
+│   ├── Cardimg.png
+│   └── games
+│       └── ImgFF.png
+├── src
+│   ├── app
+│   │   ├── juegos
+│   │   │   ├── [gameId]
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── globals.css
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── assets
+│   ├── components
+│   │   ├── checkout
+│   │   ├── games
+│   │   │   └── GamesCatalog.tsx
+│   │   ├── home
+│   │   │   ├── BenefitsSection.tsx
+│   │   │   ├── HeroSection.tsx
+│   │   │   ├── PopularGames.tsx
+│   │   │   └── PopularPackages.tsx
+│   │   ├── layout
+│   │   │   ├── Header.tsx
+│   │   │   └── MobileNavbar.tsx
+│   │   ├── orders
+│   │   └── ui
+│   ├── data
+│   │   ├── games.ts
+│   │   └── packages.ts
+│   ├── lib
+│   │   └── utils.ts
+│   └── types
+
+IMPORTANTE SOBRE ESTRUCTURA
+
+No crear carpetas innecesarias.
+
+Solo crear nuevas carpetas cuando realmente hagan falta.
+
+Rutas actuales:
+
+Home:
+src/app/page.tsx
+http://localhost:3000
+
+Catálogo de juegos:
+src/app/juegos/page.tsx
+http://localhost:3000/juegos
+
+Ruta dinámica de detalle de juego:
+src/app/juegos/[gameId]/page.tsx
+http://localhost:3000/juegos/free-fire
+http://localhost:3000/juegos/pubg-mobile
+http://localhost:3000/juegos/roblox
+
+FORMA DE TRABAJO DEFINIDA
+
+El usuario quiere mantener control total del código.
+
+Forma correcta de trabajo:
+
+1. El usuario muestra imagen, captura o diseño.
+2. Se analiza visualmente.
+3. Se divide en secciones.
+4. Se indica qué archivo se va a tocar.
+5. Se explica qué hace ese archivo.
+6. Se explica qué parte del código controla cada cosa.
+7. Se entrega código de un archivo a la vez.
+8. Se prueba en localhost.
+9. Si funciona, se continúa con el siguiente archivo.
+
+No entregar muchos archivos de golpe sin explicación.
+
+OBJETIVO DEL USUARIO
+
+El usuario quiere aprender y entender:
+
+- Qué hace cada archivo
+- Qué hace cada componente
+- Dónde editar textos
+- Dónde editar colores
+- Dónde editar botones
+- Dónde editar cards
+- Dónde editar datos
+- Cómo mantener control del código
+
+ESTADO ACTUAL GENERAL
+
+Ya existe una primera pantalla Home preliminar estable.
+
+Estado de secciones Home:
+
+Header           → Versión preliminar estable
+HeroSection      → Versión 1 estable
+PopularGames     → Versión preliminar estable
+PopularPackages  → Versión preliminar estable
+BenefitsSection  → Versión preliminar estable
+MobileNavbar     → Versión preliminar estable
+
+También existe la ventana:
+
+/juegos → Versión preliminar estable
+
+Y la ruta dinámica:
+
+/juegos/[gameId] → Funcionando con código base
+
+ARCHIVO src/app/layout.tsx
+
+Controla la estructura raíz de la app.
+
+Contenido actual:
+
+import type { Metadata } from "next";
+import "./globals.css";
+
+export const metadata: Metadata = {
+  title: "Blue Store Gaming",
+  description: "Recargas digitales para videojuegos",
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="es">
+      <body>{children}</body>
+    </html>
+  );
+}
+
+ARCHIVO src/app/globals.css
+
+Contenido base:
+
+@import "tailwindcss";
+
+:root {
+  --background: #050816;
+  --foreground: #ffffff;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+ARCHIVO src/lib/utils.ts
+
+Contenido:
+
+import { type ClassValue, clsx } from "clsx";
+import { twMerge } from "tailwind-merge";
+
+export function cn(...inputs: ClassValue[]) {
+  return twMerge(clsx(inputs));
+}
+
+HOME — ARCHIVO src/app/page.tsx
+
+Controla la pantalla principal.
+
+Contenido actual:
+
+import { BenefitsSection } from "@/components/home/BenefitsSection";
+import { HeroSection } from "@/components/home/HeroSection";
+import { PopularGames } from "@/components/home/PopularGames";
+import { PopularPackages } from "@/components/home/PopularPackages";
+import { Header } from "@/components/layout/Header";
+import { MobileNavbar } from "@/components/layout/MobileNavbar";
+
+export default function Home() {
+  return (
+    <main className="min-h-screen bg-[#030711] text-white">
+      <section className="mx-auto flex min-h-screen w-full max-w-[520px] flex-col px-6 py-6">
+        <Header />
+        <HeroSection />
+        <PopularGames />
+        <PopularPackages />
+        <BenefitsSection />
+        <MobileNavbar />
+      </section>
+    </main>
+  );
+}
+
+Línea del ancho maestro:
+
+max-w-[520px]
+
+COMPONENTE Header
+
+Archivo:
+
+src/components/layout/Header.tsx
+
+Estado:
+
+Versión preliminar estable.
+
+No tocar a menos que el usuario lo pida.
+
+Código actual recomendado:
+
+import { CircleUserRound, Menu, Search, ShoppingCart } from "lucide-react";
+
+import { Button } from "@/components/ui/button";
+
+export function Header() {
+  return (
+    <header className="-mx-6 mb-7 w-[calc(100%+3rem)] border-b border-blue-500/10 bg-[#020611] px-5 pb-5 pt-5">
+      <div className="flex w-full items-center justify-between gap-4">
+        <div className="flex items-center gap-5">
+          <Button
+            variant="ghost"
+            size="icon"
+            className="h-10 w-10 shrink-0 text-white hover:bg-blue-500/10 hover:text-blue-400"
+          >
+            <Menu className="h-7! w-7!" strokeWidth={1.8} />
+          </Button>
+
+          <div className="flex flex-col leading-none">
+            <h1 className="text-[17px] font-black tracking-[0.32em] text-white">
+              BLUE STORE
+            </h1>
+            <p className="mt-2 text-[10px] font-bold tracking-[0.55em] text-blue-500">
+              GAMING
+            </p>
+          </div>
+        </div>
+
+        <div className="flex items-center gap-3">
+          <Button
+            variant="ghost"
+            size="icon"
+            className="h-10 w-10 shrink-0 text-white hover:bg-blue-500/10 hover:text-blue-400"
+          >
+            <Search className="h-6! w-6!" strokeWidth={2} />
+          </Button>
+
+          <Button
+            variant="ghost"
+            size="icon"
+            className="relative h-10 w-10 shrink-0 text-white hover:bg-blue-500/10 hover:text-blue-400"
+          >
+            <ShoppingCart className="h-6! w-6!" strokeWidth={2} />
+
+            <span className="absolute -right-1 -top-1 flex h-5 w-5 items-center justify-center rounded-full bg-blue-600 text-[11px] font-black text-white shadow-lg shadow-blue-600/40">
+              2
+            </span>
+          </Button>
+
+          <Button
+            size="icon"
+            className="h-11 w-11 shrink-0 rounded-full bg-blue-600 text-white shadow-xl shadow-blue-600/30 hover:bg-blue-700"
+          >
+            <CircleUserRound className="h-8! w-8!" strokeWidth={2.1} />
+          </Button>
+        </div>
+      </div>
+    </header>
+  );
+}
+
+COMPONENTE HeroSection
+
+Archivo:
+
+src/components/home/HeroSection.tsx
+
+Estado:
+
+Versión 1 estable.
+
+Usa imagen:
+
+public/Cardimg.png
+
+Código actual:
+
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+
+export function HeroSection() {
+  return (
+    <div>
+      <Card className="relative -mt-4 overflow-hidden rounded-[2rem] border-blue-500/20 bg-blue-950/30 text-white shadow-[0_28px_45px_rgba(0,0,0,0.55)]">
+        <div className="absolute inset-0 bg-[url('/Cardimg.png')] bg-cover bg-center opacity-100" />
+
+        <div className="absolute inset-0 bg-[#050816]/40" />
+
+        <CardContent className="relative z-10 p-6">
+          <Badge className="mb-4 bg-blue-500/15 text-blue-300 hover:bg-blue-500/15">
+            Recargas digitales
+          </Badge>
+
+          <h2 className="text-4xl font-black leading-tight">
+            RECARGA TUS JUEGOS FAVORITOS
+          </h2>
+
+          <p className="mt-4 text-sm leading-6 text-slate-300">
+            Compra diamantes, UC, CP, VP y Robux de forma rápida, segura y con
+            verificación personalizada.
+          </p>
+
+          <div className="mt-6 flex gap-3">
+            <Button className="rounded-2xl bg-blue-500 px-5 py-6 text-sm font-bold text-white shadow-lg shadow-blue-500/30 hover:bg-blue-600">
+              Ver juegos
+            </Button>
+
+            <Button
+              variant="outline"
+              className="rounded-2xl border-blue-400/40 bg-transparent px-5 py-6 text-sm font-bold text-blue-300 hover:bg-blue-500/10 hover:text-blue-200"
+            >
+              Ver paquetes
+            </Button>
+          </div>
+        </CardContent>
+      </Card>
+
+      <div className="mt-4 flex justify-center gap-2">
+        <span className="h-2 w-2 rounded-full bg-blue-500 shadow-md shadow-blue-500/40" />
+        <span className="h-2 w-2 rounded-full bg-blue-500/30" />
+        <span className="h-2 w-2 rounded-full bg-blue-500/30" />
+      </div>
+    </div>
+  );
+}
+
+COMPONENTE PopularGames
+
+Archivo:
+
+src/components/home/PopularGames.tsx
+
+Estado:
+
+Versión preliminar estable.
+
+Código:
+
+import { Gamepad2 } from "lucide-react";
+
+import { games } from "@/data/games";
+import { Card, CardContent } from "@/components/ui/card";
+
+export function PopularGames() {
+  return (
+    <section className="mt-8">
+      <div className="mb-4 flex items-center justify-between">
+        <h3 className="text-lg font-black">Juegos populares</h3>
+        <span className="text-xs font-bold text-blue-400">Ver todos</span>
+      </div>
+
+      <div className="grid grid-cols-4 gap-3">
+        {games.slice(0, 4).map((game) => (
+          <Card
+            key={game.id}
+            className="overflow-hidden rounded-2xl border-blue-500/20 bg-slate-900/80 text-white shadow-lg shadow-blue-500/5"
+          >
+            <CardContent className="p-2">
+              <div className="mb-2 flex h-16 items-center justify-center rounded-xl bg-blue-500/10 text-blue-300">
+                <Gamepad2 size={28} />
+              </div>
+
+              <h4 className="line-clamp-2 text-center text-[10px] font-black leading-tight">
+                {game.name}
+              </h4>
+            </CardContent>
+          </Card>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+COMPONENTE PopularPackages
+
+Archivo:
+
+src/components/home/PopularPackages.tsx
+
+Estado:
+
+Versión preliminar estable.
+
+Código:
+
+import { Gem } from "lucide-react";
+
+import { packages } from "@/data/packages";
+import { Card, CardContent } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
+
+export function PopularPackages() {
+  return (
+    <section className="mt-5">
+      <div className="mb-4 flex items-center justify-between">
+        <h3 className="text-lg font-black">Paquetes populares</h3>
+        <span className="text-xs font-bold text-blue-400">Ver todos</span>
+      </div>
+
+      <div className="grid grid-cols-4 gap-2">
+        {packages.slice(0, 4).map((pack) => (
+          <Card
+            key={pack.id}
+            className="overflow-hidden rounded-2xl border-blue-500/20 bg-slate-900/80 text-white shadow-lg shadow-blue-500/5"
+          >
+            <CardContent className="p-2">
+              <div className="mb-2 flex h-14 items-center justify-center rounded-xl bg-blue-500/10 text-blue-300">
+                <Gem size={26} />
+              </div>
+
+              <h4 className="text-center text-[10px] font-black leading-tight">
+                {pack.amount} {pack.symbol}
+              </h4>
+
+              <p className="mt-1 line-clamp-1 text-center text-[9px] text-slate-400">
+                {pack.gameName}
+              </p>
+
+              <div className="mt-2 flex justify-center">
+                <Badge className="bg-blue-500 px-2 py-0.5 text-[9px] text-white hover:bg-blue-600">
+                  ${pack.priceUsd.toFixed(2)}
+                </Badge>
+              </div>
+            </CardContent>
+          </Card>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+COMPONENTE BenefitsSection
+
+Archivo:
+
+src/components/home/BenefitsSection.tsx
+
+Estado:
+
+Versión preliminar estable.
+
+Código:
+
+import { Headphones, ShieldCheck, Zap } from "lucide-react";
+
+export function BenefitsSection() {
+  return (
+    <section className="mt-7 mb-5 rounded-xl border border-blue-500/10 bg-slate-900/70 px-1 py-4 shadow-lg shadow-blue-500/5">
+      <div className="grid grid-cols-3 gap-3">
+        <div className="flex gap-2">
+          <ShieldCheck className="mt-1 h-7 w-7 shrink-0 text-blue-500" />
+
+          <div>
+            <h4 className="text-[9px] font-black uppercase leading-tight text-white">
+              Pagos 100% seguros
+            </h4>
+            <p className="mt-1 text-[9px] leading-4 text-slate-400">
+              Tu información está protegida
+            </p>
+          </div>
+        </div>
+
+        <div className="flex gap-2 border-l border-blue-500/10 pl-3">
+          <Zap className="mt-1 h-7 w-7 shrink-0 text-blue-500" />
+
+          <div>
+            <h4 className="text-[9px] font-black uppercase leading-tight text-white">
+              Recargas al instante
+            </h4>
+            <p className="mt-1 text-[9px] leading-4 text-slate-400">
+              Procesamos tu pedido rápido
+            </p>
+          </div>
+        </div>
+
+        <div className="flex gap-2 border-l border-blue-500/10 pl-3">
+          <Headphones className="mt-1 h-7 w-7 shrink-0 text-blue-500" />
+
+          <div>
+            <h4 className="text-[9px] font-black uppercase leading-tight text-white">
+              Soporte 24/7
+            </h4>
+            <p className="mt-1 text-[9px] leading-4 text-slate-400">
+              Estamos para ayudarte
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+COMPONENTE MobileNavbar
+
+Archivo:
+
+src/components/layout/MobileNavbar.tsx
+
+Estado:
+
+Versión preliminar estable.
+
+Código:
+
+import { ClipboardList, Gamepad2, Headphones, Home, UserRound } from "lucide-react";
+
+export function MobileNavbar() {
+  return (
+    <nav className="mt-auto rounded-[2rem] border border-blue-500/20 bg-transparent px-4 py-4 text-center shadow-lg shadow-blue-500/5">
+      <div className="grid grid-cols-5 items-center text-center">
+        <div className="flex flex-col items-center gap-2 text-blue-500">
+          <Home className="h-7 w-7 fill-blue-500" strokeWidth={2.2} />
+          <span className="text-sm font-medium">Inicio</span>
+        </div>
+
+        <div className="flex flex-col items-center gap-2 text-slate-300">
+          <Gamepad2 className="h-7 w-7" strokeWidth={2} />
+          <span className="text-sm font-medium">Juegos</span>
+        </div>
+
+        <div className="flex flex-col items-center gap-2 text-slate-300">
+          <ClipboardList className="h-7 w-7" strokeWidth={2} />
+          <span className="text-sm font-medium">Órdenes</span>
+        </div>
+
+        <div className="flex flex-col items-center gap-2 text-slate-300">
+          <Headphones className="h-7 w-7" strokeWidth={2} />
+          <span className="text-sm font-medium">Soporte</span>
+        </div>
+
+        <div className="flex flex-col items-center gap-2 text-slate-300">
+          <UserRound className="h-7 w-7" strokeWidth={2} />
+          <span className="text-sm font-medium">Perfil</span>
+        </div>
+      </div>
+    </nav>
+  );
+}
+
+VENTANA /juegos
+
+Archivo:
+
+src/app/juegos/page.tsx
+
+Estado:
+
+Versión preliminar estable.
+
+Código:
+
+import { GamesCatalog } from "@/components/games/GamesCatalog";
+import { Header } from "@/components/layout/Header";
+import { MobileNavbar } from "@/components/layout/MobileNavbar";
+
+export default function JuegosPage() {
+  return (
+    <main className="min-h-screen bg-[#030711] text-white">
+      <section className="mx-auto flex min-h-screen w-full max-w-[520px] flex-col px-6 py-6">
+        <Header />
+        <GamesCatalog />
+        <MobileNavbar />
+      </section>
+    </main>
+  );
+}
+
+COMPONENTE GamesCatalog
+
+Archivo:
+
+src/components/games/GamesCatalog.tsx
+
+Estado:
+
+Versión preliminar estable.
+
+Qué hace:
+
+Muestra el catálogo de juegos en la ruta:
+
+/juegos
+
+Características actuales:
+
+- Título “Juegos disponibles”
+- Descripción
+- Grid de 2 columnas
+- Cards grandes
+- Imagen de prueba solo para Free Fire
+- Icono temporal para los demás juegos
+- Animación hover/active visual
+- Aún no tiene navegación por click
+- Las redirecciones se dejarán para fases finales
+
+Imagen de prueba:
+
+public/games/ImgFF.png
+
+Código actual:
+
+import Image from "next/image";
+import { Gamepad2 } from "lucide-react";
+
+import { games } from "@/data/games";
+import { Card, CardContent } from "@/components/ui/card";
+
+export function GamesCatalog() {
+  return (
+    <section className="-mt-6">
+      <div className="mb-4">
+        <h2 className="text-2xl font-black leading-tight">
+          Juegos disponibles
+        </h2>
+
+        <p className="-mt-1 text-sm leading-6 text-slate-400">
+          Selecciona tu juego favorito y encuentra los paquetes de recarga
+          disponibles.
+        </p>
+      </div>
+
+      <div className="mb-10 grid grid-cols-2 gap-4">
+        {games.map((game) => (
+          <Card
+            key={game.id}
+            className="relative h-60 cursor-pointer overflow-hidden rounded-2xl border-blue-500/20 bg-slate-900/80 text-white shadow-lg shadow-blue-500/5 transition-transform hover:scale-[1.03] active:scale-[0.97]"
+          >
+            <CardContent className="h-full w-full p-0">
+              <div className="absolute inset-0 z-0">
+                {game.id === "free-fire" ? (
+                  <Image
+                    src="/games/ImgFF.png"
+                    alt={game.name}
+                    fill
+                    className="object-cover"
+                    sizes="(max-width: 768px) 50vw, 33vw"
+                  />
+                ) : (
+                  <div className="flex h-full w-full items-center justify-center bg-slate-800 text-blue-300">
+                    <Gamepad2 size={34} />
+                  </div>
+                )}
+
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" />
+              </div>
+
+              <div className="relative z-10 flex h-full w-full items-end justify-center -pb-2">
+                <h3 className="text-center text-sm font-black leading-tight text-white drop-shadow-md">
+                  {game.name}
+                </h3>
+              </div>
+            </CardContent>
+          </Card>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+PARTES EDITABLES DE GamesCatalog
+
+Subir/bajar contenido respecto al Header:
+
+<section className="-mt-6">
+
+Separación título-descripción:
+
+<p className="-mt-1 ...">
+
+Separación inferior antes del navbar:
+
+mb-10
+
+Número de columnas:
+
+grid-cols-2
+
+Separación entre cards:
+
+gap-4
+
+Altura de cards:
+
+h-60
+
+Redondeado:
+
+rounded-2xl
+
+Imagen de Free Fire:
+
+src="/games/ImgFF.png"
+
+Adaptación de imagen:
+
+object-cover
+
+Animación visual:
+
+hover:scale-[1.03] active:scale-[0.97]
+
+Posición del texto dentro de card:
+
+<div className="relative z-10 flex h-full w-full items-end justify-center -pb-2">
+
+RUTA DINÁMICA /juegos/[gameId]
+
+Archivo:
+
+src/app/juegos/[gameId]/page.tsx
+
+Estado:
+
+Ruta dinámica funcionando correctamente.
+
+Importante:
+
+El archivo debe llamarse exactamente:
+
+page.tsx
+
+No:
+
+page.txs
+
+La carpeta debe llamarse:
+
+[gameId]
+
+Con corchetes.
+
+Código base actual:
+
+import { Header } from "@/components/layout/Header";
+import { MobileNavbar } from "@/components/layout/MobileNavbar";
+
+type GameDetailsPageProps = {
+  params: {
+    gameId: string;
+  };
+};
+
+export default function GameDetailsPage({ params }: GameDetailsPageProps) {
+  return (
+    <main className="min-h-screen bg-[#030711] text-white">
+      <section className="mx-auto flex min-h-screen w-full max-w-[520px] flex-col px-6 py-6">
+        <Header />
+
+        <section className="-mt-6">
+          <div className="mb-4">
+            <p className="text-xs font-bold uppercase tracking-[0.3em] text-blue-400">
+              Detalle del juego
+            </p>
+
+            <h2 className="mt-2 text-2xl font-black leading-tight">
+              {params.gameId}
+            </h2>
+
+            <p className="mt-2 text-sm leading-6 text-slate-400">
+              Aquí se mostrará la información del juego, sus paquetes
+              disponibles y las opciones de recarga.
+            </p>
+          </div>
+
+          <div className="rounded-3xl border border-blue-500/20 bg-slate-900/80 p-5 shadow-lg shadow-blue-500/5">
+            <p className="text-sm text-slate-300">
+              Ruta dinámica funcionando correctamente.
+            </p>
+          </div>
+        </section>
+
+        <MobileNavbar />
+      </section>
+    </main>
+  );
+}
+
+Pruebas realizadas:
+
+http://localhost:3000/juegos/free-fire
+
+Funciona correctamente.
+
+DATOS TEMPORALES
+
+Archivo:
+
+src/data/games.ts
+
+Contiene juegos temporales:
+
+- Free Fire
+- PUBG Mobile
+- Call of Duty Mobile
+- Mobile Legends
+- Valorant
+- Roblox
+
+Estructura esperada:
+
+{
+  id: string,
+  name: string,
+  currency: string,
+  symbol: string
+}
+
+Archivo:
+
+src/data/packages.ts
+
+Contiene paquetes temporales como:
+
+- Free Fire 100 Diamantes — $0.99
+- Free Fire 310 Diamantes — $2.99
+- Free Fire 520 Diamantes — $4.99
+- PUBG Mobile 60 UC — $0.99
+
+Estructura esperada:
+
+{
+  id: string,
+  gameId: string,
+  gameName: string,
+  amount: number,
+  currency: string,
+  symbol: string,
+  priceUsd: number
+}
+
+IMPORTANTE SOBRE DATOS
+
+Los archivos games.ts y packages.ts son temporales.
+
+Más adelante los datos reales vendrán desde Supabase.
+
+Por ahora se usan para construir la interfaz visual y probar componentes.
+
+DECISIONES TOMADAS
+
+1. La Home quedó congelada por ahora como versión preliminar.
+2. La pantalla /juegos quedó preliminar.
+3. Las cards del catálogo tienen animación visual, pero no navegación todavía.
+4. Las redirecciones/clicks se harán en fases finales.
+5. Se creó la ruta dinámica /juegos/[gameId].
+6. Próximo paso: desarrollar la ventana dinámica con información de un juego a modo de prueba, probablemente Free Fire.
+
+FLUJO IDEAL FUTURO
+
+Home
+↓
+Ver todos / Juegos disponibles
+↓
+Seleccionar juego
+↓
+Página dinámica del juego
+↓
+Ver paquetes / items
+↓
+Seleccionar paquete
+↓
+Checkout / Crear orden
+↓
+Subir comprobante
+↓
+Sistema registra orden
+↓
+Telegram recibe notificación
+↓
+Admin realiza recarga
+↓
+Cliente consulta estado
+
+PRÓXIMO TRABAJO
+
+Continuar con:
+
+src/app/juegos/[gameId]/page.tsx
+
+Objetivo:
+
+Crear una ventana dinámica preliminar para un juego de prueba, mostrando:
+
+- Header reutilizado
+- Nombre del juego
+- Imagen/banner del juego
+- Descripción breve
+- Moneda/items del juego
+- Paquetes disponibles filtrados por gameId
+- Cards de paquetes
+- Botón preliminar “Continuar”
+- MobileNavbar reutilizado
+
+Por ahora no conectar clicks ni redirecciones finales.
+
+REGLA PRINCIPAL
+
+Seguir trabajando paso a paso.
+
+No modificar muchos archivos al mismo tiempo.
+
+Explicar siempre:
+
+- Qué archivo se toca
+- Qué controla ese archivo
+- Qué se va a cambiar
+- Qué línea controla cada parte
